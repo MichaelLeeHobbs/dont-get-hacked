@@ -1,0 +1,14 @@
+{
+  "name": "dont-get-hacked",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "A short, plain-English guide to keeping your Gmail, Microsoft, and Discord accounts from getting hacked.",
+  "license": "CC0-1.0",
+  "scripts": {
+    "build:pdf": "node build-pdf.mjs"
+  },
+  "devDependencies": {
+    "md-to-pdf": "^5.2.5"
+  }
+}
