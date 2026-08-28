@@ -56,8 +56,9 @@ they can already be logged in. Do these **in order, from a clean device** (see t
 
 Almost nobody gets hacked by someone guessing their password. Here's what really happens:
 
-1. You run a file you shouldn't — a "free" game mod, a cheat, a crack, or an installer a stranger sent
-   (anything ending in **`.exe`**). It's secretly a **virus that steals passwords** ("info-stealer").
+1. You run a file you shouldn't — a "free" game mod, a cheat, a crack, an installer a stranger sent, or a
+   download from a site a search result or an AI assistant pointed you to (anything ending in **`.exe`**).
+   It's secretly a **virus that steals passwords** ("info-stealer").
 2. In a couple of seconds it copies **every password your web browser saved** — *and* it copies your
    **"logged-in passes."** (When you log in somewhere, your browser holds a little pass that says
    "this is really me, don't ask again." The virus steals that pass.)
@@ -67,6 +68,30 @@ Almost nobody gets hacked by someone guessing their password. Here's what really
 
 So the two things that stop this are **(1) never running those files**, and **(2) not letting your
 browser be the thing that stores your passwords.** Everything below builds on that.
+
+---
+
+## A link from an AI is not a safety check
+
+Ask an AI assistant a question and it will happily hand you links. **Those links are not checked for
+safety.** The AI is repeating what it found in search results and on pages it read, and neither of those
+is vetted either. A fake site can rank near the top of search, and a good fake looks *identical* to the
+real one, logo and all. It happens: an AI answer points at a lookalike of a well-known site, and the
+download on that site is a virus.
+
+This is true of **every** AI assistant, Google's, Claude, ChatGPT, all of them. It's how the technology
+works, not one company being careless. So treat them all the same way.
+
+For anything you're going to **download, install, or log into**:
+
+- **Don't click the AI's link.** Go to the site the way you normally would, or type in the address you
+  already know is right.
+- **Read the web address character by character** before you type a password or run a download. One
+  swapped or added letter is the entire trick.
+- If the AI **can't tell you where the link came from**, treat it as unverified.
+
+It's the same rule as #1 below: if you didn't go get the program yourself from the maker's official site,
+don't run it.
 
 ---
 
@@ -237,7 +262,9 @@ Safe, reversible stuff first — save the harder-to-undo steps for after your ba
 4. Make sure you have **two ways back in**, *then* turn on **Gmail Advanced Protection**
    (g.co/advancedprotection).
 5. Move passwords into Bitwarden, confirm they're there, **then** clear them from your browser.
-6. Promise yourself: **no random `.exe`, no cracks, no "free" mods or cheats. Ever.**
+6. When an AI answer or a search result links you to something you'd **download or log into**, go to the
+   site yourself instead of clicking the link.
+7. Promise yourself: **no random `.exe`, no cracks, no "free" mods or cheats. Ever.**
 
 The people who get hacked skipped exactly these steps. You've got this. 💪
 
