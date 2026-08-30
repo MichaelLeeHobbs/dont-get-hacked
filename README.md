@@ -88,6 +88,14 @@ For anything you're going to **download, install, or log into**:
   already know is right.
 - **Read the web address character by character** before you type a password or run a download. One
   swapped or added letter is the entire trick.
+
+  Real: **example.com**
+  Fake: **example.com.it**
+
+  The second one has nothing to do with the first. What matters is the *end* of a web address, not the
+  start. Whoever owns the ending can put any words they like in front of it, including a real company's
+  name, so read a web address from the right. If you have to squint at it, don't use it: go to the site
+  the way you normally would instead.
 - If the AI **can't tell you where the link came from**, treat it as unverified.
 
 It's the same rule as #1 below: if you didn't go get the program yourself from the maker's official site,
